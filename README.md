@@ -1,3 +1,35 @@
+# Minha entrega
+
+Neste desafio eu usei o DIO Agent no Google Antigravity para estudar, praticar e planejar.
+
+## 1. O agente se apresentando
+
+![Agente se apresentando](docs/print-1.png)
+
+## 2. Estudar: explicação de um conceito
+
+Pedi para o agente explicar o que é um harness de agente de IA.
+
+![Explicação de conceito](docs/print-2.png)
+
+## 3. Praticar: dica que destravou um desafio
+
+Pedi ajuda em um desafio de JavaScript da DIO (somar os números de 1 até N). O agente não deu a resposta pronta, ele me deu dicas.
+
+![Dica no desafio](docs/print-3.png)
+
+## 4. Planejar: meu plano de estudos
+
+Pedi um plano de estudos. O agente me perguntou a trilha, o meu nível e o tempo que tenho para montar o plano.
+
+![Plano de estudos](docs/print-4.png)
+
+## Como foi para mim
+
+Foi a primeira vez que usei um agente de IA assim. Gostei das explicações simples e das dicas sem a resposta pronta. O plano de estudos me ajuda a saber o que estudar primeiro.
+
+---
+
 # 🤖 DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
